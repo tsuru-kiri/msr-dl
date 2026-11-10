@@ -1663,6 +1663,15 @@
       "prtsTitle": "音律联觉原声EP",
       "releaseDate": "2021-06-12"
     },
+    "5182": {
+      "artists": [
+        "塞壬唱片-MSR"
+      ],
+      "fingerprint": "sha256:b276c907f02211d514aaf5d05bb9b87d25ce075348cdd839e2a6e2d6aff21849",
+      "msrName": "卫戍协议：规程OST",
+      "prtsTitle": "卫戍协议：规程OST",
+      "releaseDate": "2026-11-10"
+    },
     "5190": {
       "artists": [
         "塞壬唱片-MSR",
@@ -2898,6 +2907,6 @@
       "releaseDate": "2022-05-13"
     }
   },
-  "generatedAt": "2026-11-03T06:12:52.383947+00:00",
+  "generatedAt": "2026-11-10T06:53:42.893958+00:00",
   "version": 2
 }
