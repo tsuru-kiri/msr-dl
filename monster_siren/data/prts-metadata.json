@@ -2049,6 +2049,16 @@
       "prtsTitle": "Zone 10⁻⁸",
       "releaseDate": "2019-12-11"
     },
+    "7754": {
+      "artists": [
+        "塞壬唱片-MSR",
+        "ゆっち / 永島光(INSPION) / そうちょう"
+      ],
+      "fingerprint": "sha256:43963962f65eb8e4b7214fb7f087c9afac563c04fb463bfb29c4cf30e9b9ce3c",
+      "msrName": "午夜钟敲十三下",
+      "prtsTitle": "午夜钟敲十三下",
+      "releaseDate": "2026-12-02"
+    },
     "7760": {
       "artists": [
         "塞壬唱片-MSR"
@@ -2907,6 +2917,6 @@
       "releaseDate": "2022-05-13"
     }
   },
-  "generatedAt": "2026-11-10T06:53:42.893958+00:00",
+  "generatedAt": "2026-12-02T21:07:36.222785+00:00",
   "version": 2
 }
