@@ -1,5 +1,14 @@
 {
   "albums": {
+    "0226": {
+      "artists": [
+        "塞壬唱片-MSR"
+      ],
+      "fingerprint": "sha256:b3ae550cd3ea9b76c2fb5b9ee7a2251fcc9c50c84076b623f37d345ed457b2c6",
+      "msrName": "星星不愿入睡OST",
+      "prtsTitle": "星星不愿入睡OST",
+      "releaseDate": "2026-12-04"
+    },
     "0227": {
       "artists": [
         "塞壬唱片-MSR",
@@ -2917,6 +2926,6 @@
       "releaseDate": "2022-05-13"
     }
   },
-  "generatedAt": "2026-12-02T21:07:36.222785+00:00",
+  "generatedAt": "2026-12-05T07:09:15.942002+00:00",
   "version": 2
 }
